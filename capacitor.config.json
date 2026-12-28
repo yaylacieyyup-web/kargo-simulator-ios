@@ -1,0 +1,12 @@
+{
+  "appId": "com.yaylacigames.kargosimulator",
+  "appName": "Kargo Simülatör",
+  "webDir": "www",
+  "backgroundColor": "#1d3a8f",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "allowsLinkPreview": false,
+    "preferredContentMode": "mobile"
+  }
+}
